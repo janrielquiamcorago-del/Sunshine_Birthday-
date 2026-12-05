@@ -48,7 +48,7 @@ button:active{transform:scale(.97)}
   <div class="intro-card">
     <div class="kicker">A little something made for you</div>
     <div class="sparkle">✦　♡　✦</div>
-    <h1>Para sa amun<br><span class="script">Chamcham</span></h1>
+    <h1>Para sa amun <br><span class="script">Chamcham</span></h1>
     <p>A tiny corner of the internet, made to celebrate someone special.</p>
     <button onclick="openSurprise()">Open your surprise ♡</button>
   </div>
